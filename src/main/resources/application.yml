@@ -1,0 +1,16 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /acme-ms-pedidos
+
+spring:
+  main:
+    web-application-type: servlet
+
+acme:
+  soap:
+    endpoint: https://run.mocky.io/v3/19217075-6d4e-4818-98bc-416d1feb7b84
+
+logging:
+  level:
+    com.acme.pedidos: DEBUG
